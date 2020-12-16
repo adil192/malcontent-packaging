@@ -1,6 +1,6 @@
 Name:           malcontent
-Version:        0.8.0
-Release:        5%{?dist}
+Version:        0.10.0
+Release:        1%{?dist}
 Summary:        Parental controls implementation
 
 License:        LGPLv2+
@@ -153,6 +153,10 @@ appstream-util validate-relax --nonet %{buildroot}%{_datadir}/metainfo/org.freed
 %{_libdir}/libmalcontent-0.so.*
 
 %changelog
+* Wed Dec 16 2020 Bastien Nocera <bnocera@redhat.com> - 0.10.0-1
++ malcontent-0.10.0-1
+- Update to 0.10.0
+
 * Tue Sep 08 2020 Bastien Nocera <bnocera@redhat.com> - 0.8.0-5
 + malcontent-0.8.0-5
 - More review comments
