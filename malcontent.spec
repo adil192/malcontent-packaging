@@ -1,6 +1,6 @@
 Name:           malcontent
-Version:        0.10.0
-Release:        3%{?dist}
+Version:        0.10.1
+Release:        1%{?dist}
 Summary:        Parental controls implementation
 
 License:        LGPLv2+
@@ -9,6 +9,7 @@ Source0:        %{url}/-/archive/%{version}/%{name}-%{version}.tar.bz2
 
 BuildRequires:  gettext
 BuildRequires:  meson
+BuildRequires:  git
 BuildRequires:  gcc
 BuildRequires:  itstool
 BuildRequires:  desktop-file-utils
@@ -22,6 +23,9 @@ BuildRequires:  pkgconfig(appstream-glib)
 BuildRequires:  pkgconfig(flatpak)
 BuildRequires:  pkgconfig(glib-testing-0)
 BuildRequires:  pam-devel
+
+# https://gitlab.freedesktop.org/pwithnall/malcontent/-/merge_requests/119
+Patch0: 0001-malcontent-control-Hide-application-in-GNOME.patch
 
 Requires: polkit
 
@@ -83,7 +87,7 @@ Summary:        Libraries for %{name}
 This package contains libmalcontent.
 
 %prep
-%autosetup -p1
+%autosetup -p1 -S git
 
 %build
 %meson -Dui=enabled
@@ -153,6 +157,11 @@ appstream-util validate-relax --nonet %{buildroot}%{_datadir}/metainfo/org.freed
 %{_libdir}/libmalcontent-0.so.*
 
 %changelog
+* Thu Aug 26 2021 Bastien Nocera <bnocera@redhat.com> - 0.10.1-1
++ malcontent-0.10.1-1
+- Update to 0.10.1
+- Hide management application in GNOME, it's accessible through the User accounts panel
+
 * Thu Jul 22 2021 Fedora Release Engineering <releng@fedoraproject.org> - 0.10.0-3
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_35_Mass_Rebuild
 
