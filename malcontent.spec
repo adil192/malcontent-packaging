@@ -1,6 +1,6 @@
 Name:           malcontent
 Version:        0.10.1
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Parental controls implementation
 
 License:        LGPLv2+
@@ -39,6 +39,7 @@ content.
 
 %package control
 Summary:        Parental Controls UI
+Requires:       %{name}%{?_isa} = %{version}-%{release}
 
 %description control
 This package contains a user interface for querying and setting parental
@@ -53,6 +54,7 @@ exceeded their allowed computer time.
 
 %package tools
 Summary:        Parental Controls Tools
+Requires:       %{name}%{?_isa} = %{version}-%{release}
 
 %description tools
 This package contains tools for querying and updating the parental controls
@@ -157,6 +159,11 @@ appstream-util validate-relax --nonet %{buildroot}%{_datadir}/metainfo/org.freed
 %{_libdir}/libmalcontent-0.so.*
 
 %changelog
+* Thu Sep 09 2021 Bastien Nocera <bnocera@redhat.com> - 0.10.1-2
++ malcontent-0.10.1-2
+- Make Parental controls app require the malcontent base package
+- Fixes: rhbz#2001555
+
 * Thu Aug 26 2021 Bastien Nocera <bnocera@redhat.com> - 0.10.1-1
 + malcontent-0.10.1-1
 - Update to 0.10.1
