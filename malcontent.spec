@@ -1,6 +1,6 @@
 Name:           malcontent
-Version:        0.10.1
-Release:        2%{?dist}
+Version:        0.10.2
+Release:        1%{?dist}
 Summary:        Parental controls implementation
 
 License:        LGPLv2+
@@ -23,9 +23,6 @@ BuildRequires:  pkgconfig(appstream-glib)
 BuildRequires:  pkgconfig(flatpak)
 BuildRequires:  pkgconfig(glib-testing-0)
 BuildRequires:  pam-devel
-
-# https://gitlab.freedesktop.org/pwithnall/malcontent/-/merge_requests/119
-Patch0: 0001-malcontent-control-Hide-application-in-GNOME.patch
 
 Requires: polkit
 
@@ -159,6 +156,10 @@ appstream-util validate-relax --nonet %{buildroot}%{_datadir}/metainfo/org.freed
 %{_libdir}/libmalcontent-0.so.*
 
 %changelog
+* Mon Oct 04 2021 Bastien Nocera <bnocera@redhat.com> - 0.10.2-1
++ malcontent-0.10.2-1
+- Update to 0.10.2
+
 * Thu Sep 09 2021 Bastien Nocera <bnocera@redhat.com> - 0.10.1-2
 + malcontent-0.10.1-2
 - Make Parental controls app require the malcontent base package
