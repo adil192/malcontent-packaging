@@ -1,0 +1,25 @@
+From ac9b8bea67a651a10d5b173482da746c297fc096 Mon Sep 17 00:00:00 2001
+From: AsciiWolf <mail@asciiwolf.com>
+Date: Thu, 30 Sep 2021 22:06:08 +0000
+Subject: [PATCH] malcontent-control: Add <compulsory_for_desktop> to the
+ AppData file
+
+---
+ .../org.freedesktop.MalcontentControl.appdata.xml.in             | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/malcontent-control/org.freedesktop.MalcontentControl.appdata.xml.in b/malcontent-control/org.freedesktop.MalcontentControl.appdata.xml.in
+index d9fbdbe..49b1502 100644
+--- a/malcontent-control/org.freedesktop.MalcontentControl.appdata.xml.in
++++ b/malcontent-control/org.freedesktop.MalcontentControl.appdata.xml.in
+@@ -34,6 +34,7 @@
+   <url type="donation">http://www.gnome.org/friends/</url>
+   <url type="translate">https://wiki.gnome.org/TranslationProject/LocalisationGuide</url>
+   <update_contact>philip_at_tecnocode.co.uk</update_contact>
++  <compulsory_for_desktop>GNOME</compulsory_for_desktop>
+   <project_group>GNOME</project_group>
+   <developer_name>The GNOME Project</developer_name>
+   <kudos>
+-- 
+2.32.0
+
