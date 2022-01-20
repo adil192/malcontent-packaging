@@ -1,6 +1,6 @@
 Name:           malcontent
 Version:        0.10.3
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Parental controls implementation
 
 License:        LGPLv2+
@@ -156,6 +156,9 @@ appstream-util validate-relax --nonet %{buildroot}%{_datadir}/metainfo/org.freed
 %{_libdir}/libmalcontent-0.so.*
 
 %changelog
+* Thu Jan 20 2022 Fedora Release Engineering <releng@fedoraproject.org> - 0.10.3-2
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_36_Mass_Rebuild
+
 * Mon Nov 08 2021 Bastien Nocera <bnocera@redhat.com> - 0.10.3-1
 - Update to 0.10.3 (#2020858)
 
