@@ -1,5 +1,5 @@
 Name:           malcontent
-Version:        0.10.5
+Version:        0.11.0
 Release:        1%{?dist}
 Summary:        Parental controls implementation
 
@@ -18,7 +18,7 @@ BuildRequires:  pkgconfig(gobject-introspection-1.0)
 BuildRequires:  pkgconfig(dbus-1)
 BuildRequires:  pkgconfig(polkit-gobject-1)
 BuildRequires:  pkgconfig(accountsservice)
-BuildRequires:  pkgconfig(gtk+-3.0)
+BuildRequires:  pkgconfig(gtk4)
 BuildRequires:  pkgconfig(appstream-glib)
 BuildRequires:  pkgconfig(flatpak)
 BuildRequires:  pkgconfig(glib-testing-0)
@@ -129,17 +129,17 @@ appstream-util validate-relax --nonet %{buildroot}%{_datadir}/metainfo/org.freed
 %files ui-devel
 %license COPYING
 %dir %{_datadir}/gir-1.0
-%{_datadir}/gir-1.0/MalcontentUi-0.gir
-%{_libdir}/libmalcontent-ui-0.so
-%{_includedir}/malcontent-ui-0/
-%{_libdir}/pkgconfig/malcontent-ui-0.pc
+%{_datadir}/gir-1.0/MalcontentUi-1.gir
+%{_libdir}/libmalcontent-ui-1.so
+%{_includedir}/malcontent-ui-1/
+%{_libdir}/pkgconfig/malcontent-ui-1.pc
 
 %files ui-libs
 %license COPYING
 %doc README.md
 %dir %{_libdir}/girepository-1.0/
-%{_libdir}/girepository-1.0/MalcontentUi-0.typelib
-%{_libdir}/libmalcontent-ui-0.so.*
+%{_libdir}/girepository-1.0/MalcontentUi-1.typelib
+%{_libdir}/libmalcontent-ui-1.so.*
 
 %files devel
 %dir %{_datadir}/gir-1.0
@@ -156,6 +156,10 @@ appstream-util validate-relax --nonet %{buildroot}%{_datadir}/metainfo/org.freed
 %{_libdir}/libmalcontent-0.so.*
 
 %changelog
+* Mon Sep 12 2022 Bastien Nocera <bnocera@redhat.com> - 0.11.0-1
++ malcontent-0.11.0-1
+- Update to 0.11.0
+
 * Tue Aug 02 2022 Bastien Nocera <bnocera@redhat.com> - 0.10.5-1
 + malcontent-0.10.5-1
 - Update to 0.10.5 (#2113504)
