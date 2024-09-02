@@ -1,9 +1,10 @@
 Name:           malcontent
 Version:        0.11.1
-Release:        6%{?dist}
+Release:        7%{?dist}
 Summary:        Parental controls implementation
 
-License:        LGPLv2+
+# Automatically converted from old format: LGPLv2+ - review is highly recommended.
+License:        LicenseRef-Callaway-LGPLv2+
 URL:            https://gitlab.freedesktop.org/pwithnall/malcontent/
 Source0:        %{url}/-/archive/%{version}/%{name}-%{version}.tar.bz2
 
@@ -157,6 +158,9 @@ appstream-util validate-relax --nonet %{buildroot}%{_datadir}/metainfo/org.freed
 %{_libdir}/libmalcontent-0.so.*
 
 %changelog
+* Mon Sep 02 2024 Miroslav Suchý <msuchy@redhat.com> - 0.11.1-7
+- convert license to SPDX
+
 * Thu Jul 18 2024 Fedora Release Engineering <releng@fedoraproject.org> - 0.11.1-6
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_41_Mass_Rebuild
 
