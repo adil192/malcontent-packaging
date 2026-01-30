@@ -28,6 +28,7 @@ BuildRequires:  pkgconfig(libadwaita-1)
 BuildRequires:  pkgconfig(appstream)
 BuildRequires:  pkgconfig(flatpak)
 BuildRequires:  pkgconfig(glib-testing-0)
+BuildRequires:  pkgconfig(gnome-desktop-4)
 BuildRequires:  pam-devel
 BuildRequires:  gtk-doc
 BuildRequires:  libsoup3-devel
