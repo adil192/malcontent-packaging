@@ -16,7 +16,7 @@ BuildRequires:  gettext
 BuildRequires:  gi-docgen
 BuildRequires:  meson
 BuildRequires:  cmake
-BuildRequires:  git
+BuildRequires:  git-core
 BuildRequires:  gcc
 BuildRequires:  itstool
 BuildRequires:  desktop-file-utils
