@@ -9,6 +9,7 @@ Source0:        https://tecnocode.co.uk/downloads/%{name}/%{name}-%{gnome_tarbal
 Source1:        https://gitlab.gnome.org/pwithnall/libgsystemservice/-/archive/0.3.0/libgsystemservice-0.3.0.tar.bz2
 Source2:        gvdb.tar.xz
 Source3:        http://www.corpit.ru/mjt/tinycdb/tinycdb-0.81.tar.gz
+Patch0: 322-fix-system-call-filters.patch
 
 %gnome_check_version
 
